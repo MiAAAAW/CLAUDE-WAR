@@ -1,0 +1,63 @@
+# CLAUDE WAR: ONE IA ARMY
+# Core dependencies
+
+# Anthropic SDK
+anthropic>=0.50.0
+
+# Async infrastructure
+asyncio-mqtt>=0.16.2
+aiohttp>=3.9.5
+aiofiles>=23.2.1
+
+# Redis (message bus)
+redis>=5.0.4
+hiredis>=2.3.2
+
+# Vector memory
+chromadb>=0.5.3
+
+# PostgreSQL (structured memory)
+asyncpg>=0.29.0
+psycopg2-binary>=2.9.9
+
+# Data processing
+pandas>=2.2.2
+numpy>=1.26.4
+scipy>=1.13.0
+
+# Web scraping / data feeds
+playwright>=1.44.0
+beautifulsoup4>=4.12.3
+httpx>=0.27.0
+feedparser>=6.0.11
+
+# Finance data
+yfinance>=0.2.40
+ccxt>=4.3.36
+
+# Environment
+python-dotenv>=1.0.1
+pydantic>=2.7.4
+pydantic-settings>=2.3.1
+
+# Serialization
+orjson>=3.10.5
+msgpack>=1.0.8
+
+# Logging & monitoring
+structlog>=24.2.0
+rich>=13.7.1
+
+# Scheduling
+apscheduler>=3.10.4
+
+# API server (for dashboard)
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.1
+websockets>=12.0
+
+# Utilities
+tenacity>=8.3.0
+python-dateutil>=2.9.0
+pytz>=2024.1
+uuid7>=0.1.0
